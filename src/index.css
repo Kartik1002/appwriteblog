@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Styles for the HTML of a blog post (written in the TinyMCE editor).
+   Tailwind resets headings, lists, etc. to plain text, so without these rules
+   a post would lose its headings, bullets and links.
+   --------------------------------------------------------------------------- */
+.post-content h1 { font-size: 1.875rem; font-weight: 700; margin: 1rem 0; }
+.post-content h2 { font-size: 1.5rem;   font-weight: 700; margin: 1rem 0; }
+.post-content h3 { font-size: 1.25rem;  font-weight: 600; margin: 1rem 0; }
+.post-content p  { margin: 0.75rem 0; }
+.post-content ul { list-style: disc;    padding-left: 1.5rem; margin: 0.75rem 0; }
+.post-content ol { list-style: decimal; padding-left: 1.5rem; margin: 0.75rem 0; }
+.post-content a  { color: #2563eb; text-decoration: underline; }
+.post-content img { max-width: 100%; height: auto; }
